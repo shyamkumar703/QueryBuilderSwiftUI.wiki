@@ -8,6 +8,7 @@
 * `Int`
 * `Double`
 * `Float`
+
 If you've conformed additional types to `IsComparable`, you need to call `setComparableTypes` in your `AppDelegate`
 
 ```swift
