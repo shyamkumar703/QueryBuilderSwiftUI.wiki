@@ -1,6 +1,6 @@
 `QueryBuilderSDK` provides several functions to configure the module as a whole.
 
-## `static func setComparableTypes(to array: [(any IsComparable.Type)])`
+## setComparableTypes
 `QueryBuilder` conforms several common types to `IsComparable` out of the box:
 * `Bool`
 * `Date`
